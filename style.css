@@ -50,3 +50,4 @@ main {
   cursor: pointer;
   transition: transform .08s ease-in-out;
 }
+.btn:hover { transform: translateY(1px) scale(.99); }
